@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#081426">
+<title>Asistentes y Artifacts · Kit de IA SRTI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="barra"><a class="marca" href="index.html">Kit de IA · SRTI</a><a class="volver" href="index.html">‹ Todas las guías</a></header>
+<main>
+<p class="num">Guía 3</p><h1>Asistentes y Artifacts</h1><p class="uso">Montar su asistente y entender qué es real</p><nav class="saltos" aria-label="En esta guía"><a href="#como-disenar-un-buen-asistente">Cómo diseñar un buen asistente</a><a href="#como-montarlo">Cómo montarlo</a><a href="#ejemplo-de-skill">Ejemplo de Skill</a><a href="#tutorial-de-claude-artifacts">Tutorial de Claude Artifacts</a><a href="#interfaz-o-aplicacion">Interfaz o aplicación</a></nav><p>Menús consultados el 26 de noviembre de 2026; pueden cambiar. La diferencia entre las funciones está en el comparativo.</p>
+<h2 id="como-disenar-un-buen-asistente">Cómo diseñar un buen asistente</h2>
+<ol><li><strong>Una tarea.</strong> «Revisar actas» funciona mejor que «ayudarme en todo».</li><li><strong>Insumos indispensables.</strong> Qué debe pedir antes de empezar.</li><li><strong>Reglas comprobables.</strong> «Cita el texto de cada hallazgo» se puede verificar; «sé riguroso», no.</li><li><strong>Formato fijo.</strong> El mismo cada vez.</li><li><strong>Límites.</strong> Qué no decide.</li><li><strong>Prueba con trampa.</strong> Incluya una contradicción y una instrucción escondida. Si no las maneja, ajuste.</li></ol>
+<p>Use la ficha del Laboratorio 2 como plantilla.</p>
+<h2 id="como-montarlo">Cómo montarlo</h2>
+<div class="tabla"><table><thead><tr><th scope="col">Plataforma</th><th scope="col">Pasos</th><th scope="col">Tenga en cuenta</th></tr></thead><tbody><tr><td data-t="Plataforma">Claude Projects</td><td data-t="Pasos">Web: Projects &gt; New Project &gt; instrucciones &gt; archivos ficticios</td><td data-t="Tenga en cuenta">Free: hasta 5 proyectos</td></tr><tr><td data-t="Plataforma">ChatGPT Projects</td><td data-t="Pasos">Nuevo proyecto &gt; instrucciones &gt; archivos</td><td data-t="Tenga en cuenta">Free: 5 archivos por proyecto</td></tr><tr><td data-t="Plataforma">Skill en Gemini</td><td data-t="Pasos">Web: Customize &gt; Skills &gt; Create</td><td data-t="Tenga en cuenta">Cuenta personal, mayor de 18</td></tr><tr><td data-t="Plataforma">Skill en Claude</td><td data-t="Pasos">Activar ejecución de código; Customize &gt; Skills &gt; cargar carpeta en ZIP</td><td data-t="Tenga en cuenta">Las Skills pueden incluir código: instale solo las que conozca</td></tr><tr><td data-t="Plataforma">Agente en Copilot Chat</td><td data-t="Pasos">Crear agente &gt; instrucciones &gt; fuentes permitidas</td><td data-t="Tenga en cuenta">Depende de la licencia y de TI</td></tr><tr><td data-t="Plataforma">Cualquier chat</td><td data-t="Pasos">Pegar la ficha al iniciar</td><td data-t="Tenga en cuenta">Sin configuración</td></tr></tbody></table></div>
+<h2 id="ejemplo-de-skill">Ejemplo de Skill</h2>
+<div class="copiable"><button type="button" class="copiar" data-n="1">Copiar</button><pre id="c1">revision-documentos-tecnicos/
+  SKILL.md
+  references/criterios_calidad.md
+  templates/matriz_observaciones.xlsx</pre></div>
+<div class="copiable"><button type="button" class="copiar" data-n="2">Copiar</button><pre id="c2">---
+name: revision-documentos-tecnicos
+description: Revisa de forma preliminar documentos técnicos de infraestructura de transporte con criterios verificables. Úsala cuando pidan revisar un documento técnico.
+---
+1. Identifica objeto, alcance y documentos.
+2. Compara cantidades, dimensiones, actividades y afirmaciones.
+3. Registra cada hallazgo con cita y página.
+4. Separa hechos, hipótesis y recomendaciones.
+5. Entrega la matriz de la plantilla.
+No inventes normas. No apruebes ni rechaces.</pre></div>
+<h2 id="tutorial-de-claude-artifacts">Tutorial de Claude Artifacts</h2>
+<div class="tabla"><table><thead><tr><th scope="col">Paso</th><th scope="col">Qué hacer</th></tr></thead><tbody><tr><td data-t="Paso">1. Ingresar</td><td data-t="Qué hacer">Inicie sesión en Claude y active «Create and edit files» en Settings &gt; Capabilities</td></tr><tr><td data-t="Paso">2. Conversar</td><td data-t="Qué hacer">Abra una conversación nueva, sin archivos que no deban usarse</td></tr><tr><td data-t="Paso">3. Instruir</td><td data-t="Qué hacer">Describa usuario, tarea, pantallas, reglas y lo que no debe simular</td></tr><tr><td data-t="Paso">4. Generar</td><td data-t="Qué hacer">Pida primero la estructura; revise antes de seguir</td></tr><tr><td data-t="Paso">5. Agregar módulos</td><td data-t="Qué hacer">Un cambio por mensaje; cada paso debe quedar usable</td></tr><tr><td data-t="Paso">6. Agregar IA</td><td data-t="Qué hacer">Pida que el Artifact consulte a Claude con la capacidad nativa vigente, solo al pulsar un botón. La primera vez pide permiso</td></tr><tr><td data-t="Paso">7. Probar</td><td data-t="Qué hacer">Cambie el texto de entrada: la respuesta debe cambiar. Pruebe una cita falsa</td></tr><tr><td data-t="Paso">8. Refinar</td><td data-t="Qué hacer">Pruebe en celular; ajuste legibilidad y navegación</td></tr><tr><td data-t="Paso">9. Corregir</td><td data-t="Qué hacer">Diga qué hizo, qué esperaba y qué ocurrió</td></tr><tr><td data-t="Paso">10. Guardar</td><td data-t="Qué hacer">El Artifact queda en su cuenta; anote la versión que funciona. Compartir se configura en web o escritorio</td></tr><tr><td data-t="Paso">11. Evolucionar</td><td data-t="Qué hacer">Liste lo que falta para uso real</td></tr></tbody></table></div>
+<p><a class="boton" href="construir.html">Ver los prompts para construir un revisor</a></p>
+<h2 id="interfaz-o-aplicacion">Interfaz o aplicación</h2>
+<div class="tabla"><table><thead><tr><th scope="col">Se ve</th><th scope="col">Es real solo si</th></tr></thead><tbody><tr><td data-t="Se ve">Un botón «Analizar»</td><td data-t="Es real solo si">La respuesta cambia al cambiar la entrada</td></tr><tr><td data-t="Se ve">Una tabla de hallazgos</td><td data-t="Es real solo si">Cada cita se puede comprobar</td></tr><tr><td data-t="Se ve">Un historial</td><td data-t="Es real solo si">Persiste y se sabe quién hizo qué</td></tr><tr><td data-t="Se ve">Un «Enviar»</td><td data-t="Es real solo si">Existe una integración autorizada</td></tr><tr><td data-t="Se ve">Un inicio de sesión</td><td data-t="Es real solo si">Hay usuarios y permisos verificados</td></tr></tbody></table></div>
+<p>Compartir un Artifact no lo convierte en un sistema institucional. Usuarios, auditoría, base de datos, gestión documental y repositorio normativo requieren desarrollo, infraestructura y autorización.</p><nav class="paso" aria-label="Otras guías"><a href="prompts.html"><small>Anterior</small>Biblioteca de prompts</a><a class="sig" href="comparativo.html"><small>Siguiente</small>Comparativo de herramientas</a></nav>
+</main>
+<footer><p><strong>Material de capacitación.</strong> No es una herramienta oficial del INVÍAS ni autoriza el uso de información institucional.</p>
+<p>Use solo datos ficticios o de uso autorizado. Esta página no pide ni guarda datos suyos.</p></footer>
+<script src="kit.js"></script>
+</body>
+</html>
